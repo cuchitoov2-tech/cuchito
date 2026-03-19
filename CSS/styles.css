@@ -1,0 +1,124 @@
+/* FONDO */
+body{
+    background: linear-gradient(135deg, #0f172a, #1e1b4b, #020617);
+    color: #e2e8f0;
+    font-size:20px;
+    font-family: Arial, sans-serif;
+    margin:0;
+}
+
+/* NAV */
+nav{
+    background: rgba(0,0,0,0.7);
+    padding:15px;
+    text-align:center;
+    backdrop-filter: blur(10px);
+}
+
+nav a{
+    color:#a78bfa;
+    margin:20px;
+    text-decoration:none;
+    font-size:20px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+    text-shadow:0 0 10px #38bdf8;
+}
+
+/* TITULO */
+h1{
+    text-align:center;
+    font-size:50px;
+    padding:20px;
+    color:#a78bfa;
+    text-shadow:0 0 15px #a78bfa, 0 0 30px #38bdf8;
+}
+
+/* SUBTITULOS */
+h2{
+    text-align:center;
+    font-size:30px;
+    margin-top:30px;
+    color:#38bdf8;
+    text-shadow:0 0 10px #38bdf8;
+}
+
+/* TEXTOS */
+p{
+    max-width:800px;
+    margin:auto;
+    line-height:1.6;
+    padding:10px;
+}
+
+/* IMAGEN */
+img{
+    display:block;
+    margin:auto;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(56,189,248,0.6);
+}
+
+/* VIDEOS */
+.videos{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin:20px;
+}
+
+.videos video{
+    width:300px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(167,139,250,0.7);
+    transition:0.3s;
+}
+
+.videos video:hover{
+    transform: scale(1.08);
+    box-shadow:0 0 25px #38bdf8;
+}
+
+/* FORMULARIO */
+form{
+    background: rgba(0,0,0,0.6);
+    padding:20px;
+    max-width:500px;
+    margin:auto;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(56,189,248,0.5);
+}
+
+
+input{
+    width:100%;
+    padding:10px;
+    border-radius:8px;
+    border:none;
+    margin-bottom:10px;
+}
+
+/* BOTONES */
+input[type="submit"]{
+    background: linear-gradient(45deg, #38bdf8, #a78bfa);
+    color:white;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+input[type="submit"]:hover{
+    transform: scale(1.05);
+    box-shadow:0 0 15px #38bdf8;
+}
+
+/* ICONO */
+.fa-instagram{
+    color:#ff4d9d;
+    font-size:30px;
+    margin-right:8px;
+    text-shadow:0 0 10px #ff4d9d;
+}
